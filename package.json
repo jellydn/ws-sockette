@@ -26,7 +26,7 @@
   },
   "dependencies": {
     "diary": "0.4.5",
-    "ws": "8.23.3"
+    "ws": "8.23.4"
   },
   "devDependencies": {
     "@trivago/prettier-plugin-sort-imports": "4.3.0",
